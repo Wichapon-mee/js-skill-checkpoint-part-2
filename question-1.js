@@ -10,3 +10,12 @@ const techcoolPeople = [
 ];
 
 // เริ่มเขียนโค้ดตรงนี้
+let  allPeople = [];
+let  totalSchoolPeople = [...techupPeople,...techcoolPeople]
+    for (let i = 0; i < totalSchoolPeople.length ; i++ ){
+            if (totalSchoolPeople[i].age < 20){
+              allPeople.push(totalSchoolPeople[i]);
+            }
+           
+    }
+console.log(allPeople)

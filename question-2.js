@@ -7,3 +7,13 @@ const students = [
 ];
 
 // เริ่มเขียนโค้ดตรงนี้
+function  totalScoreStudent (info){
+        return info.filter((number)=> number.score > 50)
+                   .map((number)=> number.score * 0.1 + number.score )
+                   .reduce((acc,cur) => acc + cur )
+        
+
+}
+
+const totalscore = totalScoreStudent(students)
+console.log(`Total score is ${totalscore}`)

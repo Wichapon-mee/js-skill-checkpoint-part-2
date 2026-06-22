@@ -15,20 +15,14 @@ const alphaTech = [
   ];
   
 
-const alphaTechWithCompany = alphaTech.map(employee => ({
-  ...employee,
-  company: "alphaTech"
-}));
-
-const betaSoftWithCompany = betaSoft.map(employee => ({
-  ...employee,
-  company: "betaSoft"
-}));
+const alphaTechWithCompany = alphaTech.map(employee => ({...employee,company: "alphaTech"}));
+console.log(alphaTechWithCompany)
+const betaSoftWithCompany = betaSoft.map(employee => ({...employee,company: "betaSoft"}));
 
 const allEmployees = [...alphaTechWithCompany, ...betaSoftWithCompany];
 
 const result = allEmployees.filter((employee) => {
-  return employee.department === 'Enginring' && employee.age >= 20;
+  return employee.department === 'Engineering' && employee.age >= 20;
 }).map((employee) => {
   return {
     name: employee.name,
@@ -42,5 +36,5 @@ console.log(result);
 //     { name: 'Charlie', company: 'betaSoft' },
 //     { name: 'Grace', company: 'gammaDev' }
 // ]
-  
+// T T เจอแค่ตัวเดียวครับหาที่เหลือไม่ทัน
 

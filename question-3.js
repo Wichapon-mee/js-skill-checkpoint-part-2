@@ -1,1 +1,13 @@
 // เริ่มเขียนโค้ดตรงนี้
+async function getUsers(){
+    try{
+        const getInfo = await fetch("https://jsonplaceholder.typicode.com/users");
+        const users = await getInfo.json();
+        const longNames = users.filter((users) => users.name.length > 17)
+                               .map((users) => users.name)
+             console.log(longNames);
+    }catch(error){
+             console.log(error)
+    }
+}
+
